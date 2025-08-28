@@ -1,0 +1,27 @@
+{
+  "strategies": {
+    "cex_cex": {
+      "enabled": true,
+      "max_net_profit_bps": 10,
+      "min_volume": {"USDT": 100}
+    },
+    "dex_cex": {
+      "enabled": true,
+      "max_net_profit_bps": 20,
+      "max_gas_usd": 10,
+      "slippage_tolerance": 0.5
+    },
+    "dexdex": {
+      "enabled": false,
+      "max_net_profit_bps": 25
+    },
+    "futures": {
+      "enabled": false,
+      "funding_threshold": 0.001
+    }
+  },
+  "risk": {
+    "max_position_usd": 10000,
+    "max_open_sagas": 10
+  }
+}
